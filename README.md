@@ -127,14 +127,93 @@ erDiagram
   LISTINGS ||--o{ WISHLIST_ITEMS : "saved in"
   BOOKINGS ||--o| REVIEWS : "reviewed by"
 
-  USERS { int id PK; string name; string email UK; string avatar_url; string location; text bio; bool is_host; datetime created_at }
-  CATEGORIES { int id PK; string slug UK; string name; string icon }
-  AMENITIES { int id PK; string name UK; string icon; string group }
-  LISTINGS { int id PK; int host_id FK; int category_id FK; string title; text description; string property_type; string city; string state; string country; float latitude; float longitude; int price_per_night; int cleaning_fee; int max_guests; int bedrooms; int beds; int bathrooms; datetime created_at; datetime updated_at; datetime deleted_at }
-  LISTING_PHOTOS { int id PK; int listing_id FK; string url; int position }
-  BOOKINGS { int id PK; int listing_id FK; int guest_id FK; date check_in; date check_out; int guests; string status; int nightly_price; int nights; int cleaning_fee; int service_fee; int taxes; int total_price; datetime created_at }
-  REVIEWS { int id PK; int listing_id FK; int author_id FK; int booking_id FK "UNIQUE"; int rating; int cleanliness; int accuracy; int check_in; int communication; int location; int value; text comment; datetime created_at }
-  WISHLIST_ITEMS { int id PK; int user_id FK; int listing_id FK; datetime created_at }
+  USERS {
+    int id PK
+    string name
+    string email UK
+    string avatar_url
+    string location
+    text bio
+    bool is_host
+    datetime created_at
+  }
+  CATEGORIES {
+    int id PK
+    string slug UK
+    string name
+    string icon
+  }
+  AMENITIES {
+    int id PK
+    string name UK
+    string icon
+    string group
+  }
+  LISTINGS {
+    int id PK
+    int host_id FK
+    int category_id FK
+    string title
+    text description
+    string property_type
+    string city
+    string state
+    string country
+    float latitude
+    float longitude
+    int price_per_night
+    int cleaning_fee
+    int max_guests
+    int bedrooms
+    int beds
+    int bathrooms
+    datetime created_at
+    datetime updated_at
+    datetime deleted_at
+  }
+  LISTING_PHOTOS {
+    int id PK
+    int listing_id FK
+    string url
+    int position
+  }
+  BOOKINGS {
+    int id PK
+    int listing_id FK
+    int guest_id FK
+    date check_in
+    date check_out
+    int guests
+    string status
+    int nightly_price
+    int nights
+    int cleaning_fee
+    int service_fee
+    int taxes
+    int total_price
+    datetime created_at
+  }
+  REVIEWS {
+    int id PK
+    int listing_id FK
+    int author_id FK
+    int booking_id FK, UK
+    int rating
+    int cleanliness
+    int accuracy
+    int check_in
+    int communication
+    int location
+    int value
+    text comment
+    datetime created_at
+  }
+  WISHLIST_ITEMS {
+    int id PK
+    int user_id FK
+    int listing_id FK
+    datetime created_at
+  }
 ```
 
 Design decisions:
