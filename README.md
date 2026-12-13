@@ -6,9 +6,9 @@ A working copy of Airbnb's **Homes** marketplace. You can browse and search stay
 
 | | |
 |---|---|
-| **Live app** | https://scaler-airbnb-assignment.vercel.app |
-| **API (Render)** | https://airbnb-clone-api-ehwa.onrender.com — Swagger docs at [`/docs`](https://airbnb-clone-api-ehwa.onrender.com/docs) |
-| **Repository** | https://github.com/Arcanine19-prog/scaler-airbnb-assignment |
+| **Live app** | https://bnb-eta-two.vercel.app |
+| **API (Render)** | https://airbnb-clone-api-7zt0.onrender.com — Swagger docs at [`/docs`](https://airbnb-clone-api-7zt0.onrender.com/docs) |
+| **Repository** | https://github.com/BomberSlug/bnb |
 
 > The API runs on Render's free tier and sleeps when idle, so the **first load can take ~30–50 seconds**. After that it's fast.
 
